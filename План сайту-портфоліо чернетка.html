@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>План сайту-портфоліо: чернетка</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="план-сайту-портфоліо-чернетка">План сайту-портфоліо: чернетка</h1>
+<p>13 груд. 2026 р. · @Tetiana</p>
+<h2 id="позиціонування">Позиціонування</h2>
+<p><strong>Тетяна, UI/UX-дизайнерка: проєктую мобільні застосунки та сайти для спільнот і сервісів, щоб людям було легко знаходити потрібне.</strong></p>
+<p>Першим на головній показуємо кейс Razom: це мобільний застосунок подій і спільнот, тож він найкраще підтверджує це речення.</p>
+<h2 id="сторінки-сайту">Сторінки сайту</h2>
+<p>Сайт із 6 сторінок: головна, три кейси, про мене, контакт. З трьома роботами окрема сторінка-список кейсів не потрібна, вони вміщаються на головній.</p>
+<table><thead><tr><th>Сторінка</th><th>Навіщо вона</th><th>Що на ній</th></tr></thead><tbody><tr><td>Головна</td><td>За 30 секунд пояснити, хто ти і чому тобі варто написати</td><td>Позиціонування, 3 кейси, формат співпраці, контакт</td></tr><tr><td>Кейс 1: Razom</td><td>Показати, як ти думаєш, а не лише фінальні екрани</td><td>Задача, твоя роль, процес, рішення, результат</td></tr><tr><td>Кейс 2: India Cafe</td><td>Показати, як ти переосмислюєш наявний сайт: від дослідження до адаптивного дизайну.</td><td>Задача, аудиторія, дослідження, рішення для трьох екранів, твоя роль</td></tr><tr><td>Кейс 3: Аудіокниги ВСЛ</td><td>Показати, як ти в команді додаєш новий розділ у наявний сайт.</td><td>Проблема, процес, персона, user flow, рішення, твоя роль у команді</td></tr><tr><td>Про мене</td><td>Дати клієнту відчуття, з ким він працюватиме</td><td>Коротка історія, підхід до роботи, інструменти, фото</td></tr><tr><td>Контакт</td><td>Прибрати тертя перед першим листом</td><td>Що написати в запиті, канали зв&#39;язку, доступність</td></tr></tbody></table>
+<p>Сторінку «Контакт» можна замінити блоком на головній плюс посиланням у шапці, якщо хочеш ще коротший сайт.</p>
+<h2 id="головна-сторінка-блоки">Головна сторінка: блоки</h2>
+<p>Головна веде відвідувача від «хто це» до «пишу їй» за шість блоків, кейси стоять другими, бо саме їх шукає клієнт.</p>
+<ol><li><p><strong>Перший екран (hero).</strong> Ім&#39;я, позиціонування одним реченням, одна кнопка «Обговорити проєкт» і посилання «Дивитись роботи». Тут ти кажеш, що робиш і що відкрита до проєктів.</p></li><li><p><strong>Три кейси.</strong> Картка на кожен: обкладинка, [назва продукту], одне речення про задачу, твоя роль, тип роботи (наприклад, [онбординг / дашборд / редизайн]). Тут ти показуєш, з якими задачами вже справлялася.</p></li><li><p><strong>З чим я допомагаю.</strong> 3–4 пункти послуг у межах проєктної роботи: [перелік послуг ]. Тут ти пояснюєш, що конкретно можна в тебе замовити.</p></li><li><p><strong>Як я працюю.</strong> 3–5 кроків твого процесу від брифу до передачі макетів розробці: [твої кроки]. Тут ти знімаєш страх клієнта «а як це буде виглядати».</p></li><li><p><strong>Коротко про мене.</strong> 2–3 речення: 1.5 роки досвіду в інтерфейсах для невеликих SaaS-продуктів, [що тобі в цьому цікаво], посилання на сторінку «Про мене». Тут ти стаєш людиною, а не набором макетів.</p></li><li><p><strong>Контакт.</strong> Заклик написати, [email / Telegram / LinkedIn / Behance / Dribbble], [дата або статус доступності]. Тут ти кажеш, як і коли з тобою можна почати.</p></li></ol>
+<p>Блок відгуків свідомо не включено: у брифі немає даних, чи вони є. Якщо є хоча б 2, він стає між блоками 4 і 5.</p>
+<h2 id="питання-до-тебе">Питання до тебе</h2>
+<p>Без цих відповідей наступний крок (тексти й структура кейсів) буде вигадкою. Відмічай, на що вже відповіла.</p>
+<p><strong>Про три роботи</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox" disabled> Що це за продукти: назва, сфера, для кого?</p><p>Відповідь: Razom — мобільний застосунок подій і спільнот; India Cafe — редизайн сайту кафе; ВСЛ — розділ аудіокниг на сайті видавництва.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Яка була твоя роль у кожному: робила все сама чи в команді, які частини твої?</p><p>Відповідь: Razom — тім-лід; India Cafe — робила особисто; ВСЛ — тім-лід (розподіл завдань і контроль термінів, дослідження та інтерв&#39;ю, user flow і вайрфрейми, UI та дизайн-система, перевірка макетів колег, презентація результату).</p></li><li data-checked="false"><p><input type="checkbox" disabled> Це комерційні проєкти, пет-проєкти чи навчальні?</p><p>Відповідь: навчальні.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Чи можна показувати їх публічно, чи є NDA і що треба приховати? відповідь nda немає</p></li><li data-checked="false"><p><input type="checkbox" disabled> Чи є хоч якісь результати: цифри, відгук клієнта, що змінилося після запуску?</p><p>Відповідь: поки немає.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Які матеріали процесу збереглися: дослідження, вайрфрейми, варіанти, що відкинула?</p><p>Відповідь (матеріали у Figma): Razom — user flow, персона, референси й конкуренти, ескізи, UI Kit; India Cafe — дослідження, аналіз конкурентів, вайрфрейми, UI Kit і сітка; ВСЛ — дослідження, інтерв&#39;ю, персона, user flow, вайрфрейми, дизайн-система.</p></li></ul>
+<p><strong>Про роботу, яку шукаєш</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox" disabled> Хто твій ідеальний клієнт: засновник стартапу, продуктова команда, агенція?</p><p>Відповідь: малий бізнес.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Якого обсягу проєкти береш: окремий екран, фіча, редизайн, дизайн-система?</p><p>Відповідь: не вказую.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Скільки годин на тиждень готова давати і з якої дати?</p><p>Відповідь: не вказую.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Чи хочеш вказувати ціни або формат оплати (погодинно, за проєкт)?</p><p>Відповідь: не вказую.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Мова сайту: українська, англійська чи обидві?</p><p>Відповідь: українська та англійська.</p></li></ul>
+<p><strong>Про тебе</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox" disabled> Які послуги точно робиш, а за які не берешся?</p><p>Відповідь: дизайн сайтів і мобільних застосунків.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Як виглядає твій процес роботи по кроках?</p><p>Відповідь: бриф → дослідження → user flow → вайрфрейми → UI → тестування.</p></li><li data-checked="false"><p><input type="checkbox" disabled> В яких інструментах працюєш?</p><p>Відповідь: Figma.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Що хочеш розповісти про себе поза роботою, і чи буде фото?</p><p>Відповідь: не вказую.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Чи є відгуки від клієнтів або колег?</p><p>Відповідь: немає.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Які канали зв&#39;язку виносимо на сайт?</p><p>Відповідь: email, Telegram.</p></li></ul>
+<p><strong>Про сам сайт</strong></p>
+<ul><li data-checked="false"><p><input type="checkbox" disabled> Які 2–3 референси тобі подобаються і що саме в кожному?</p><p>Відповідь: <a href="https://www.behance.net/gallery/251777483/UIUX-Website-portfolio-sajt-komandy-Development">сайт команди розробки</a> — концепція; <a href="https://www.behance.net/gallery/244370785/dizajn-menju-dlja-restorana">меню ресторану</a> — кольорова гама; <a href="https://www.behance.net/gallery/200593585/Food-app-design-mobile-app">застосунок доставки їжі</a> — анімація. Загалом подобається, коли в портфоліо видно дизайн-мислення.</p></li><li data-checked="false"><p><input type="checkbox" disabled> На чому збираєш: Framer, Webflow, Tilda, Readymag чи код?</p><p>Відповідь: макет у Figma, платформу для сайту ще не обрано.</p></li><li data-checked="false"><p><input type="checkbox" disabled> Чи є домен і власний візуальний стиль (лого, шрифти, кольори)? ні</p></li></ul>
+<h2 id="кейс-1-razom-чернетка-з-figma">Кейс 1: Razom (чернетка з Figma)</h2>
+<p>Razom — мобільний застосунок, де можна знаходити події та спільноти за своїми інтересами. Опис складено за видимими екранами <a href="https://www.figma.com/design/2Kb6b84SZqMYHKpTiEgL0h/Razom?node-id=438-20731">файлу у Figma</a>.</p>
+<ul><li><p><strong>Задача:</strong> [яку проблему користувача вирішує застосунок]</p></li><li><p><strong>Моя роль:</strong> тім-лід; [що саме робила як тім-лід]</p></li><li><p><strong>Тип проєкту:</strong> навчальний</p></li><li><p><strong>Процес:</strong> у файлі є сторінки з userflow, персоною, референсами й конкурентами, ескізами, а також UI Kit. [Що з цього показати і які висновки зроблено]</p></li><li><p><strong>Рішення:</strong></p><ul><li><p>вибір інтересів під час онбордингу, щоб підбирати події;</p></li><li><p>сторінка події з датою, адресою, ведучими та кнопкою «Стежити» за організатором;</p></li><li><p>фільтри за форматом, ціною, містом, датою й категоріями;</p></li><li><p>профіль із відвіданими та збереженими подіями, відгуками та інтересами.</p></li></ul></li><li><p><strong>Візуальна мова:</strong> мотиви української вишивки, поєднання темного орнаментального тла зі світлими екранами.</p></li><li><p><strong>Результат:</strong> [цифри, відгуки або висновки з тестування]</p></li></ul>
+<h2 id="кейс-2-india-cafe-чернетка-з-figma">Кейс 2: India Cafe (чернетка з Figma)</h2>
+<p>Редизайн сайту кафе індійської кухні в місті Чемберсбург. Опис складено за блоком About project із файлу «Моє індійське кафе» у Figma.</p>
+<ul><li><p><strong>Задача:</strong> старий сайт був дуже мінімальним, без сучасної айдентики, яскравих фото й емоційної подачі. Мета: зробити сучасний і зручний дизайн, щоб залучити більше клієнтів.</p></li><li><p><strong>Аудиторія:</strong> люди, які живуть поруч, любителі індійської їжі, зайняті професіонали, сім&#39;ї.</p></li><li><p><strong>Дослідження:</strong> аналіз конкурентів, соцмереж і відгуків. Кафе мало оцінки 4,5–4,9 на різних платформах, але сайт цього не показував.</p></li><li><p><strong>Рішення:</strong> зберегти атмосферу кафе та передати її на сайті; десктопна, планшетна й мобільна версії, сітка, UI-kit.</p></li><li><p><strong>Моя роль:</strong> робила проєкт особисто</p></li><li><p><strong>Тип проєкту:</strong> навчальний; це не замовлення кафе.</p></li><li><p><strong>Результат:</strong> [відгуки, тестування або висновки]</p></li></ul>
+<h2 id="кейс-3-аудіокниги-всл-чернетка-з-figma">Кейс 3: Аудіокниги ВСЛ (чернетка з Figma)</h2>
+<p>Новий розділ аудіокниг на сайті «Видавництва Старого Лева». Опис складено за макетом <a href="https://www.figma.com/design/TCVZNUUECiPL6Z9sKf3HCX/%D0%92%D0%A1%D0%9B--Copy-">ВСЛ у Figma</a>.</p>
+<ul><li><p><strong>Задача:</strong> розширити асортимент видавництва аудіоформатом; за описом у макеті, раніше були лише електронні та друковані книги.</p></li><li><p><strong>Проблема:</strong> аудіоформат мало популяризований серед читачів, зокрема молодих фахівців, які цінують гнучкість.</p></li><li><p><strong>Процес:</strong> дослідження аудиторії, аналіз конкурентів та інтерв&#39;ю; user flow і вайрфрейми; UI-концепти, фінальний дизайн і дизайн-система; тестування та передача розробникам.</p></li><li><p><strong>Рішення:</strong> адаптувати наявний сайт під власний user flow, не змінюючи кольорів і шрифтів; спроєктувати логіку сторінки та шлях користувача.</p></li><li><p><strong>Моя роль:</strong> тім-лід: розподіл завдань і контроль термінів, дослідження та інтерв&#39;ю, user flow і вайрфрейми, UI та дизайн-система, перевірка макетів колег, презентація результату</p></li><li><p><strong>Тип проєкту:</strong> навчальний; це не замовлення видавництва</p></li><li><p><strong>Результат:</strong> [висновки тестування, відгуки]</p></li></ul>
+</body>
+</html>
