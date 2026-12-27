@@ -69,12 +69,14 @@ a:focus-visible {
   display: grid;
   grid-template-columns: minmax(0, 1fr) var(--media-width);
   align-items: start;
-  padding-top: 102px;
+  /* Вертикальні відступи стискаються на низьких екранах, щоб кнопки було видно
+     без прокрутки. Максимуми відповідають макету у Figma. */
+  padding-top: clamp(24px, calc(25vh - 120px), 102px);
   padding-bottom: 183px;
 }
 
 .hero__text {
-  padding-top: 81px;
+  padding-top: clamp(16px, calc(25vh - 130px), 81px);
 }
 
 .hero__title {
@@ -83,7 +85,7 @@ a:focus-visible {
 }
 
 .hero__subtitle {
-  margin-top: 66px;
+  margin-top: clamp(20px, calc(20vh - 90px), 66px);
   font-size: clamp(20px, 1.944vw, 28px);
 }
 
@@ -92,7 +94,7 @@ a:focus-visible {
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 32px;
-  margin-top: 69px;
+  margin-top: clamp(20px, calc(20vh - 90px), 69px);
   padding-left: 1px;
   font-size: 20px;
 }
